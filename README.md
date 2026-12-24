@@ -16,8 +16,8 @@ A Java console program that draws the Palestinian flag using colored asterisks. 
 Prerequisites: JDK 8 or later.
 
 ```bash
-git clone https://github.com/rifkihariyanto25/Bendera-Palestina.git
-cd Bendera-Palestina
+git clone https://github.com/rifkihariyanto25/java-palestine-flag.git
+cd java-palestine-flag
 javac -d bin src/palestina.java
 java -cp bin palestina
 ```
