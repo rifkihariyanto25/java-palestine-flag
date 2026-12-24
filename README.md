@@ -1,19 +1,19 @@
-# Bendera Palestina
+# Palestinian Flag
 
-Program konsol Java yang menggambar bendera Palestina menggunakan karakter bintang berwarna. Proyek ini merupakan latihan perulangan bersarang.
+A Java console program that draws the Palestinian flag using colored asterisks. It was built to practice nested loops.
 
-## Fitur
+## Features
 
-- Membentuk segitiga merah dan garis berwarna dengan perulangan bersarang
-- Mewarnai karakter dengan kode escape ANSI
+- Draws the red triangle and colored stripes with nested loops
+- Colors characters with ANSI escape codes
 
-## Teknologi
+## Tech Stack
 
 - Java
 
-## Cara Menjalankan
+## Getting Started
 
-Prasyarat: JDK 8 atau versi yang lebih baru.
+Prerequisites: JDK 8 or later.
 
 ```bash
 git clone https://github.com/rifkihariyanto25/Bendera-Palestina.git
@@ -22,6 +22,6 @@ javac -d bin src/palestina.java
 java -cp bin palestina
 ```
 
-## Catatan
+## Notes
 
-- Terminal harus mendukung kode warna ANSI agar warna bendera tampil.
+- The terminal must support ANSI color codes for the flag colors to appear.
