@@ -1,18 +1,27 @@
-## Getting Started
+# Bendera Palestina
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Program konsol Java yang menggambar bendera Palestina menggunakan karakter bintang berwarna. Proyek ini merupakan latihan perulangan bersarang.
 
-## Folder Structure
+## Fitur
 
-The workspace contains two folders by default, where:
+- Membentuk segitiga merah dan garis berwarna dengan perulangan bersarang
+- Mewarnai karakter dengan kode escape ANSI
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## Teknologi
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+- Java
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+## Cara Menjalankan
 
-## Dependency Management
+Prasyarat: JDK 8 atau versi yang lebih baru.
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+```bash
+git clone https://github.com/rifkihariyanto25/Bendera-Palestina.git
+cd Bendera-Palestina
+javac -d bin src/palestina.java
+java -cp bin palestina
+```
+
+## Catatan
+
+- Terminal harus mendukung kode warna ANSI agar warna bendera tampil.
